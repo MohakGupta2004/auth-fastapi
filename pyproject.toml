@@ -1,0 +1,11 @@
+[project]
+name = "fastapi-app"
+version = "0.1.0"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]"
+]
+
+[tool.poe.tasks]  # Add custom scripts using Poe the Poet (poethepoet library)
+run = "uvicorn main:app --reload"
+test = "pytest -q"
